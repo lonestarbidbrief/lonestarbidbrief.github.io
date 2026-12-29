@@ -3,21 +3,21 @@ permalink: /sitemap.xml
 ---
 {% raw %}<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://lonestarbidbrief.github.io/</loc><lastmod>2026-12-28</lastmod></url>
-<url><loc>https://lonestarbidbrief.github.io/pricing.html</loc><lastmod>2026-12-28</lastmod></url>
-<url><loc>https://lonestarbidbrief.github.io/sample.html</loc><lastmod>2026-12-28</lastmod></url>
-<url><loc>https://lonestarbidbrief.github.io/find.html</loc><lastmod>2026-12-28</lastmod></url>
-<url><loc>https://lonestarbidbrief.github.io/how-it-works.html</loc><lastmod>2026-12-28</lastmod></url>
-<url><loc>https://lonestarbidbrief.github.io/about.html</loc><lastmod>2026-12-28</lastmod></url>
-<url><loc>https://lonestarbidbrief.github.io/texas-bid-sources.html</loc><lastmod>2026-12-28</lastmod></url>
-<url><loc>https://lonestarbidbrief.github.io/faq.html</loc><lastmod>2026-12-28</lastmod></url>
-<url><loc>https://lonestarbidbrief.github.io/contact.html</loc><lastmod>2026-12-28</lastmod></url>
-<url><loc>https://lonestarbidbrief.github.io/start.html</loc><lastmod>2026-12-28</lastmod></url>
-<url><loc>https://lonestarbidbrief.github.io/resources.html</loc><lastmod>2026-12-28</lastmod></url>
-<url><loc>https://lonestarbidbrief.github.io/guides/texas-janitorial-contracts.html</loc><lastmod>2026-12-28</lastmod></url>
-<url><loc>https://lonestarbidbrief.github.io/guides/texas-grounds-contracts.html</loc><lastmod>2026-12-28</lastmod></url>
-<url><loc>https://lonestarbidbrief.github.io/privacy.html</loc><lastmod>2026-12-28</lastmod></url>
-<url><loc>https://lonestarbidbrief.github.io/terms.html</loc><lastmod>2026-12-28</lastmod></url>
-<url><loc>https://lonestarbidbrief.github.io/cancellation.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://lonestarbidbrief.com/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://lonestarbidbrief.com/pricing</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://lonestarbidbrief.com/sample</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://lonestarbidbrief.com/find</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://lonestarbidbrief.com/how-it-works</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://lonestarbidbrief.com/about</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://lonestarbidbrief.com/texas-bid-sources</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://lonestarbidbrief.com/faq</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://lonestarbidbrief.com/contact</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://lonestarbidbrief.com/start</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://lonestarbidbrief.com/resources</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://lonestarbidbrief.com/guides/texas-janitorial-contracts</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://lonestarbidbrief.com/guides/texas-grounds-contracts</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://lonestarbidbrief.com/privacy</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://lonestarbidbrief.com/terms</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://lonestarbidbrief.com/cancellation</loc><lastmod>2026-12-28</lastmod></url>
 </urlset>
 {% endraw %}
